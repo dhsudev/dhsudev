@@ -39,7 +39,16 @@ Check out [👉 this list 👈](42Curriculum.md) for a quick look at all my proj
 
 ### 📫 Contact
 
-[![Message me on Discord](https://img.shields.io/badge/Message_me_on_Discord-dhsudev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/544463906379399169)
+[![Message me on Discord](https://img.shields.io/badge/Message_me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/544463906379399169)
+
+---
+
+### ☕ Support Me
+
+<p align="center">
+  <a href="https://ko-fi.com/dhsudev"><img src="img/kofi.jpg" alt="Support dhsudev on Ko-fi" width="400"></a>
+</p>
+
 ---
 
 ### 🦦 My Stats
